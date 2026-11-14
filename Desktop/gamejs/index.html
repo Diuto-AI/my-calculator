@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Guessing game</title>
+</head>
+<body class="love">
+    <section id="like">
+        <div class="heading">
+        <h2>Number guessing game</h2>
+        </div>
+        <div class="body">
+        <p>Try and guess a random number betwen 1 and 100.<br><p/>
+            you have 7 attempts to guess the right number.
+        </p></div>
+         
+        <div class="flight">
+        <h3 class="number" style="text-align: center; ">Guess a number</h3><p/>
+       <p id="jsguessans"></p>
+    </div>
+        <div class="input">
+            <input type="number" id="guess" max="100">
+        </div>
+        <div class="button">
+        <button type="submit" onclick="guessNumber()">Submit</button>
+        <button ><a href="index.html">Restart</a></button>
+    </div>
+        
+        <div class="quote">
+            <h3>Previous guesses: <span id="previous"> </span></h3>
+            <h3>Guesses remaining: <span id="countdown"> 7</span></h3>
+        </div>
+
+    </section>
+    <script src="game.js"></script>
+</body>
+</html>
