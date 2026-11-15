@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>calculator</title>
+</head>
+<body class="body">
+    <h1 style="text-align: center;">CALCULATOR</h1><p/>
+    <section id="heading">
+    <div class="head">
+        <div class="display">
+    <input type="text" class="fold" id="display" readonly></div>
+    
+    <div class="content">
+    
+    <button onclick="removeDisplay()" class="addNumber">C</button>
+    <button onclick="removedisplay()" class="addNumber">AC</button>
+    <button onclick="addNumber('*')"class="addNumber">*</button>
+    <button onclick="addNumber('/')"class="addNumber">/</button><br>
+    <button onclick="addNumber('7')" class="addNumber">7</button>
+    <button onclick="addNumber('8')"class="addNumber">8</button>
+    <button onclick="addNumber('9')" class="addNumber">9</button>
+    <button onclick="addNumber('+')"class="addNumber">+</button><br>
+    <button onclick="addNumber('4')"class="addNumber">4</button>
+    <button onclick="addNumber('5')"class="addNumber">5</button>
+    <button onclick="addNumber('6')"class="addNumber">6</button>
+    <button onclick="addNumber('%')"class="addNumber">%</button><br>
+    <button onclick="addNumber('1')"class="addNumber">1</button>
+    <button onclick="addNumber('2')"class="addNumber">2</button>
+    <button onclick="addNumber('3')"class="addNumber">3</button>
+    <button onclick="addNumber('-')"class="addNumber">-</button><br>
+    <button onclick="addNumber('0')"class="addNumber">0</button>
+    <button onclick="addNumber('.')"class="addNumber">.</button>
+    <button onclick="calculate()"class="addNumber">=</button>
+    </div>
+    </div>
+    </section>
+    <script src="calc.js"></script>
+</body>
+</html>
